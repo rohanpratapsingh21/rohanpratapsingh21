@@ -19,11 +19,14 @@
 
 Hey! I'm **Rohan Pratap Singh**, a Computer Science & AI student at **Newton School of Technology, Rishihood University**.
 
-- 🔭 Building full-stack applications and practical side projects.
-- 🌱 Currently learning **System Design, backend engineering, and problem solving**.
-- 💡 Interested in building useful products with clean UI and reliable backend systems.
-- 🤝 Open to collaborating on interesting projects and learning with developers.
-- ⚡ I enjoy turning ideas into things people can actually use.
+```js
+const rohan = {
+  building: "full-stack apps & side projects",
+  learning: ["System Design", "Backend", "Problem Solving"],
+  openTo: "collaborating on interesting projects",
+  motto: "Build. Break. Learn. Repeat."
+};
+```
 
 ---
 
@@ -31,21 +34,7 @@ Hey! I'm **Rohan Pratap Singh**, a Computer Science & AI student at **Newton Sch
 
 <div align="center">
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=javascript,python,cpp,html,css" alt="Languages" />
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" alt="Frontend tools" />
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,prisma" alt="Backend and databases" />
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" alt="Developer tools" />
+<img src="https://skillicons.dev/icons?i=js,python,cpp,html,css,react,nextjs,tailwind,vite,nodejs,express,mongodb,postgres,mysql,prisma,sqlite,git,github,vscode,postman,figma&perline=7" alt="JavaScript, Python, C++, HTML, CSS, React, Next.js, Tailwind, Vite, Node.js, Express, MongoDB, PostgreSQL, MySQL, Prisma, SQLite, Git, GitHub, VS Code, Postman, Figma" />
 
 </div>
 
@@ -53,12 +42,28 @@ Hey! I'm **Rohan Pratap Singh**, a Computer Science & AI student at **Newton Sch
 
 ## 🚀 Featured Projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| **BedConnect** | Hospital bed and critical-care resource discovery concept | React, Node.js, PostgreSQL |
-| **Doodh Hisab** | Simple dairy tracking and daily record management | Full Stack |
-| **Vynk** | Browser-based video calling app | WebRTC, JavaScript |
-| **CodeOrbit** | Competitive programming progress dashboard concept | Web Development |
+<table>
+<tr>
+<td width="33%" valign="top">
+<h3 align="center">📹 Vynk</h3>
+<p align="center">Real-time video calling in the browser</p>
+<p align="center"><code>WebRTC · JavaScript</code></p>
+<p align="center"><a href="https://github.com/rohanpratapsingh21/Vynk"><b>Code</b></a> · <a href="https://vynk-client.vercel.app"><b>Live Demo</b></a></p>
+</td>
+<td width="33%" valign="top">
+<h3 align="center">🏥 BedConnect</h3>
+<p align="center">Hospital bed and critical-care resource discovery concept</p>
+<p align="center"><code>React · Node.js · PostgreSQL</code></p>
+<p align="center"><a href="https://github.com/rohanpratapsingh21/hospital-bed-connect-demo"><b>Code</b></a></p>
+</td>
+<td width="33%" valign="top">
+<h3 align="center">🥛 Doodh Hisab</h3>
+<p align="center">Milk accounting app for daily records</p>
+<p align="center"><code>Python · KivyMD · SQLite</code></p>
+<p align="center"><a href="https://github.com/rohanpratapsingh21/Doodh-Hisab-App"><b>Code</b></a></p>
+</td>
+</tr>
+</table>
 
 > Explore my repositories for source code, experiments, and ongoing work.
 
@@ -67,13 +72,6 @@ Hey! I'm **Rohan Pratap Singh**, a Computer Science & AI student at **Newton Sch
 ## 📊 GitHub Analytics
 
 <div align="center">
-
-<a href="https://github.com/rohanpratapsingh21">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rohanpratapsingh21&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub stats" />
-</a>
-<a href="https://github.com/rohanpratapsingh21">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohanpratapsingh21&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</a>
 
 <img width="72%" src="https://streak-stats.demolab.com?user=rohanpratapsingh21&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
@@ -92,8 +90,6 @@ Hey! I'm **Rohan Pratap Singh**, a Computer Science & AI student at **Newton Sch
 <a href="mailto:rohanpratapsingh426@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br/><br/>
-
-### 💬 “Build. Break. Learn. Repeat.”
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:6e40c9,100:0d1117&height=110&section=footer" width="100%" alt="Animated footer" />
 
