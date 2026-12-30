@@ -1,89 +1,100 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Rohan%20Pratap%20Singh&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Devloper&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
+<div align="center">
 
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=rohanpratapsingh21 ">
-    <img src="https://komarev.com/ghpvc/?username=rohanpratapsingh21 &label=Profile%20views&color=00FFFF&style=flat-square" alt="rohanpratapsingh21 's profile views" />
-  </a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6e40c9,100:00d4ff&height=220&section=header&text=ROHAN%20PRATAP%20SINGH&fontSize=38&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20CS%20%26%20AI%20Student&descAlignY=58&descSize=16" width="100%" alt="Animated profile header" />
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/rohanpratapsingh21 ">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=rohanpratapsingh21 &cache_seconds=7200&layout=compact&theme=github_dark&border_radius=10" alt="rohanpratapsingh21 's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=rohanpratapsingh21 &theme=github_dark&hide_border=true&cache_seconds=86400" alt="rohanpratapsingh21 's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=rohanpratapsingh21 &theme=github_dark&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Rohan Pratap Singh's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=rohanpratapsingh21 &theme=github_dark&radius=10" alt="rohanpratapsingh21 's Activity Graph" />
-</p>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+things+for+the+web+%F0%9F%92%BB;Full+Stack+Developer+in+progress+%F0%9F%9A%80;Learning+System+Design+%26+Data+Structures;Turning+ideas+into+real+projects+%E2%9C%A8" alt="Typing animation" />
+</a>
 
+<br/>
 
-## 🛠️ Languages & Tools
+<img src="https://komarev.com/ghpvc/?username=rohanpratapsingh21&label=PROFILE+VIEWS&color=6e40c9&style=for-the-badge" alt="Profile views" />
+<a href="https://github.com/rohanpratapsingh21?tab=followers"><img src="https://img.shields.io/github/followers/rohanpratapsingh21?label=FOLLOWERS&style=for-the-badge&color=0e75b6" alt="GitHub followers" /></a>
 
-<h3 align="center">Programming Languages</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" />
+</div>
 
-</p>
+---
 
-<h3 align="center">Frontend</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" />
+## 👨‍💻 About Me
 
-</p>
+Hey! I'm **Rohan Pratap Singh**, a Computer Science & AI student at **Newton School of Technology, Rishihood University**.
 
-<h3 align="center">Backend</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="40" />
+- 🔭 Building full-stack applications and practical side projects.
+- 🌱 Currently learning **System Design, backend engineering, and problem solving**.
+- 💡 Interested in building useful products with clean UI and reliable backend systems.
+- 🤝 Open to collaborating on interesting projects and learning with developers.
+- ⚡ I enjoy turning ideas into things people can actually use.
 
-</p>
+---
 
-<h3 align="center">Database</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="40" />
+## 🧰 Tech Stack
 
-</p>
+<div align="center">
 
-<h3 align="center">Tools</h3>
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="40" />
+**Languages**
 
-</p>
+<img src="https://skillicons.dev/icons?i=javascript,python,cpp,html,css" alt="Languages" />
 
-<p align="center">
-  <a href="https://github.com/rohanpratapsingh21 ">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=rohanpratapsingh21 &langs_count=8&layout=compact&theme=github_dark&border_radius=10" alt="Top Languages" />
-  </a>
-</p>
+**Frontend**
 
-## 🔗 Connect with Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/rohan-pratap-singh-721284320/"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Rohan Pratap Singh's LinkedIn"/></a>&nbsp;&nbsp;
-  <a href="https://www.youtube.com/@RohanProtocol"><img align="center" src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white&color=FF00FF" alt="Rohan Pratap Singh's YouTube"/></a>&nbsp;&nbsp;
-  <a href="mailto:rohanpratapsingh426@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Rohan Pratap Singh's Email"/></a>
-</p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" alt="Frontend tools" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cyprieng/github-breakout/main/example/dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cyprieng/github-breakout/main/example/light.svg" />
-  <img alt="Breakout Game" src="https://raw.githubusercontent.com/cyprieng/github-breakout/main/example/light.svg" />
-</picture>
+**Backend & Databases**
 
-<p align="center"><a href="https://www.buymeacoffee.com/chamidudili" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,prisma" alt="Backend and databases" />
 
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" alt="Developer tools" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| **BedConnect** | Hospital bed and critical-care resource discovery concept | React, Node.js, PostgreSQL |
+| **Doodh Hisab** | Simple dairy tracking and daily record management | Full Stack |
+| **Vynk** | Browser-based video calling app | WebRTC, JavaScript |
+| **CodeOrbit** | Competitive programming progress dashboard concept | Web Development |
+
+> Explore my repositories for source code, experiments, and ongoing work.
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<a href="https://github.com/rohanpratapsingh21">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rohanpratapsingh21&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub stats" />
+</a>
+<a href="https://github.com/rohanpratapsingh21">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohanpratapsingh21&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</a>
+
+<img width="72%" src="https://streak-stats.demolab.com?user=rohanpratapsingh21&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=rohanpratapsingh21&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/rohan-pratap-singh-721284320/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.youtube.com/@RohanProtocol"><img src="https://img.shields.io/badge/YouTube-RohanProtocol-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<a href="mailto:rohanpratapsingh426@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br/><br/>
+
+### 💬 “Build. Break. Learn. Repeat.”
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:6e40c9,100:0d1117&height=110&section=footer" width="100%" alt="Animated footer" />
+
+</div>
