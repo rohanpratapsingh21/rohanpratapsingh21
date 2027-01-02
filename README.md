@@ -70,13 +70,16 @@ Hey! I'm **Rohan Pratap Singh**, a Computer Science & AI student at **Newton Sch
 <div align="center">
 
 <a href="https://github.com/rohanpratapsingh21">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rohanpratapsingh21&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub stats" />
-</a>
-<a href="https://github.com/rohanpratapsingh21">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohanpratapsingh21&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img width="72%" src="https://streak-stats.demolab.com?user=rohanpratapsingh21&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </a>
 
-<img width="72%" src="https://streak-stats.demolab.com?user=rohanpratapsingh21&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<br/>
+
+<a href="https://github.com/rohanpratapsingh21?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore-My%20Repositories-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub repositories" />
+</a>
+
+<br/><br/>
 
 <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=rohanpratapsingh21&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" />
 
