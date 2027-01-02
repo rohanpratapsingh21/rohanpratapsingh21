@@ -1,96 +1,78 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6e40c9,100:00d4ff&height=220&section=header&text=ROHAN%20PRATAP%20SINGH&fontSize=38&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20CS%20%26%20AI%20Student&descAlignY=58&descSize=16" width="100%" alt="Animated profile header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05070d,45:172554,100:0891b2&height=190&section=header&text=ROHAN%20PRATAP%20SINGH&fontSize=36&fontColor=e2e8f0&fontAlignY=38&animation=fadeIn&desc=FULL%20STACK%20DEVELOPER%20%7C%20CS%20%26%20AI&descAlignY=60&descSize=14" width="100%" alt="Rohan Pratap Singh — animated profile banner" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+things+for+the+web+%F0%9F%92%BB;Full+Stack+Developer+in+progress+%F0%9F%9A%80;Learning+System+Design+%26+Data+Structures;Turning+ideas+into+real+projects+%E2%9C%A8" alt="Typing animation" />
-</a>
+<a href="https://readme-typing-svg.demolab.com/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2600&pause=850&color=38BDF8&center=true&vCenter=true&width=680&lines=%24+whoami+%E2%86%92+Rohan+Pratap+Singh;%24+building+useful+things+for+the+web;%24+learning+backend+%26+system+design;%24+turning+ideas+into+working+software" alt="Animated terminal-style introduction" /></a>
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=rohanpratapsingh21&label=PROFILE+VIEWS&color=6e40c9&style=for-the-badge" alt="Profile views" />
-<a href="https://github.com/rohanpratapsingh21?tab=followers"><img src="https://img.shields.io/github/followers/rohanpratapsingh21?label=FOLLOWERS&style=for-the-badge&color=0e75b6" alt="GitHub followers" /></a>
+<p>
+<img src="https://komarev.com/ghpvc/?username=rohanpratapsingh21&label=VISITORS&color=0891b2&style=flat-square" alt="Profile visitor counter" />
+<a href="https://github.com/rohanpratapsingh21?tab=followers"><img src="https://img.shields.io/github/followers/rohanpratapsingh21?label=FOLLOWERS&style=flat-square&color=2563eb" alt="GitHub followers" /></a>
+<a href="https://github.com/rohanpratapsingh21?tab=repositories"><img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20BUILD-16a34a?style=flat-square" alt="Open to building projects" /></a>
+</p>
 
 </div>
 
----
+```text
+┌─[rohan@github]─[~]
+└──$ cat about.txt
 
-## 👨‍💻 About Me
+  Rohan Pratap Singh
+  B.Tech · Computer Science & AI
+  Newton School of Technology · Rishihood University
 
-Hey! I'm **Rohan Pratap Singh**, a Computer Science & AI student at **Newton School of Technology, Rishihood University**.
+  I enjoy building full-stack applications, exploring backend
+  engineering, and learning how scalable systems are designed.
 
-```js
-const rohan = {
-  building: "full-stack apps & side projects",
-  learning: ["System Design", "Backend", "Problem Solving"],
-  openTo: "collaborating on interesting projects",
-  motto: "Build. Break. Learn. Repeat."
-};
+  CURRENT FOCUS
+  ├── Full-stack development
+  ├── Backend engineering & APIs
+  ├── Data structures and problem solving
+  └── System design
+
+  PHILOSOPHY: Build. Break. Learn. Repeat.
 ```
 
----
-
-## 🧰 Tech Stack
+## `$ cat tech-stack.json`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,python,cpp,html,css,react,nextjs,tailwind,vite,nodejs,express,mongodb,postgres,mysql,prisma,sqlite,git,github,vscode,postman,figma&perline=7" alt="JavaScript, Python, C++, HTML, CSS, React, Next.js, Tailwind, Vite, Node.js, Express, MongoDB, PostgreSQL, MySQL, Prisma, SQLite, Git, GitHub, VS Code, Postman, Figma" />
+<img src="https://skillicons.dev/icons?i=js,python,cpp,html,css,react,nextjs,tailwind,nodejs,express,mongodb,postgres,mysql,prisma,sqlite,git,github,vscode,postman&perline=7" alt="Technologies: JavaScript, Python, C++, HTML, CSS, React, Next.js, Tailwind CSS, Node.js, Express, MongoDB, PostgreSQL, MySQL, Prisma, SQLite, Git, GitHub, VS Code and Postman" />
 
 </div>
 
----
+## `$ ls ./projects`
 
-## 🚀 Featured Projects
+| Project | What it does | Stack | Source |
+|:--|:--|:--|:--|
+| **Vynk** | Browser-based real-time video calling | `WebRTC` `JavaScript` | [Repository](https://github.com/rohanpratapsingh21/Vynk) · [Live](https://vynk-client.vercel.app) |
+| **BedConnect** | Hospital bed and critical-care resource discovery concept | `React` `Node.js` `PostgreSQL` | [Repository](https://github.com/rohanpratapsingh21/hospital-bed-connect-demo) |
+| **Doodh Hisab** | Daily milk records and accounting | `Python` `KivyMD` `SQLite` | [Repository](https://github.com/rohanpratapsingh21/Doodh-Hisab-App) |
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<h3 align="center">📹 Vynk</h3>
-<p align="center">Real-time video calling in the browser</p>
-<p align="center"><code>WebRTC · JavaScript</code></p>
-<p align="center"><a href="https://github.com/rohanpratapsingh21/Vynk"><b>Code</b></a> · <a href="https://vynk-client.vercel.app"><b>Live Demo</b></a></p>
-</td>
-<td width="33%" valign="top">
-<h3 align="center">🏥 BedConnect</h3>
-<p align="center">Hospital bed and critical-care resource discovery concept</p>
-<p align="center"><code>React · Node.js · PostgreSQL</code></p>
-<p align="center"><a href="https://github.com/rohanpratapsingh21/hospital-bed-connect-demo"><b>Code</b></a></p>
-</td>
-<td width="33%" valign="top">
-<h3 align="center">🥛 Doodh Hisab</h3>
-<p align="center">Milk accounting app for daily records</p>
-<p align="center"><code>Python · KivyMD · SQLite</code></p>
-<p align="center"><a href="https://github.com/rohanpratapsingh21/Doodh-Hisab-App"><b>Code</b></a></p>
-</td>
-</tr>
-</table>
+> More experiments and builds are available in my [repositories](https://github.com/rohanpratapsingh21?tab=repositories).
 
-> Explore my repositories for source code, experiments, and ongoing work.
-
----
-
-## 📊 GitHub Analytics
+## `$ ./github-stats`
 
 <div align="center">
 
-<img width="72%" src="https://streak-stats.demolab.com?user=rohanpratapsingh21&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=rohanpratapsingh21&show_icons=true&theme=transparent&hide_border=true&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1&rank_icon=github" alt="GitHub profile statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohanpratapsingh21&layout=compact&theme=transparent&hide_border=true&title_color=38bdf8&text_color=cbd5e1" alt="Most used programming languages on GitHub" />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=rohanpratapsingh21&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" />
+<img width="72%" src="https://streak-stats.demolab.com?user=rohanpratapsingh21&theme=transparent&hide_border=true&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub contribution streak" />
+
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=rohanpratapsingh21&bg_color=00000000&color=94a3b8&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 
 </div>
 
----
-
-## 🤝 Connect With Me
+## `$ ping rohan`
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/rohan-pratap-singh-721284320/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.youtube.com/@RohanProtocol"><img src="https://img.shields.io/badge/YouTube-RohanProtocol-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-<a href="mailto:rohanpratapsingh426@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohan-pratap-singh-721284320/)
+[![YouTube](https://img.shields.io/badge/YouTube-RohanProtocol-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@RohanProtocol)
+[![Email](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rohanpratapsingh426@gmail.com)
 
-<br/><br/>
+<p><i>Always curious. Always building.</i></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:6e40c9,100:0d1117&height=110&section=footer" width="100%" alt="Animated footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,55:172554,100:05070d&height=100&section=footer" width="100%" alt="Animated footer banner" />
 
 </div>
